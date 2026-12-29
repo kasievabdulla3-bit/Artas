@@ -1,0 +1,680 @@
+[
+  {
+    "text": "запусти steam",
+    "tool": "launch_app",
+    "args": {
+      "name": "steam"
+    }
+  },
+  {
+    "text": "открой папку проекты",
+    "tool": "open_folder",
+    "args": {
+      "path": "проекты"
+    }
+  },
+  {
+    "text": "поставь громкость 30",
+    "tool": "set_volume",
+    "args": {
+      "level": 30
+    }
+  },
+  {
+    "text": "увеличь громкость на 15",
+    "tool": "change_volume",
+    "args": {
+      "delta": 15
+    }
+  },
+  {
+    "text": "сделай тише",
+    "tool": "change_volume",
+    "args": {
+      "delta": -10
+    }
+  },
+  {
+    "text": "какой заряд батареи",
+    "tool": "get_battery_status",
+    "args": {}
+  },
+  {
+    "text": "какие процессы грузят компьютер",
+    "tool": "list_processes",
+    "args": {
+      "limit": 10
+    }
+  },
+  {
+    "text": "проверь интернет",
+    "tool": "network_status",
+    "args": {}
+  },
+  {
+    "text": "что ты делал недавно",
+    "tool": "get_task_history",
+    "args": {
+      "limit": 5
+    }
+  },
+  {
+    "text": "почему не работает интернет",
+    "tool": "network_status",
+    "args": {}
+  },
+  {
+    "text": "что грузит память",
+    "tool": "list_processes",
+    "args": {
+      "limit": 10
+    }
+  },
+  {
+    "text": "заверши процесс chrome",
+    "tool": "terminate_process",
+    "args": {
+      "name": "chrome"
+    }
+  },
+  {
+    "text": "сделай скриншот",
+    "tool": "take_screenshot",
+    "args": {}
+  },
+  {
+    "text": "найди файл отчет",
+    "tool": "search_files",
+    "args": {
+      "query": "отчет",
+      "folder": ""
+    }
+  },
+  {
+    "text": "найди большие файлы",
+    "tool": "find_large_files",
+    "args": {
+      "folder": "",
+      "limit": 10
+    }
+  },
+  {
+    "text": "сравни папки alpha и beta",
+    "tool": "compare_folders",
+    "args": {
+      "left": "alpha",
+      "right": "beta",
+      "limit": 8
+    }
+  },
+  {
+    "text": "сравни файлы alpha.txt и beta.txt",
+    "tool": "compare_files",
+    "args": {
+      "left": "alpha.txt",
+      "right": "beta.txt"
+    }
+  },
+  {
+    "text": "прочитай страницу example.com",
+    "tool": "fetch_webpage",
+    "args": {
+      "url": "example.com",
+      "max_chars": 12000
+    }
+  },
+  {
+    "text": "загрузи веб-страницу https://example.com/docs",
+    "tool": "fetch_webpage",
+    "args": {
+      "url": "https://example.com/docs",
+      "max_chars": 12000
+    }
+  },
+  {
+    "text": "найди в интернете информацию об искусственном интеллекте",
+    "tool": "search_web_results",
+    "args": {
+      "query": "искусственном интеллекте",
+      "max_results": 5
+    }
+  },
+  {
+    "text": "сравни файл alpha.txt с файлом beta.txt",
+    "tool": "compare_files",
+    "args": {
+      "left": "alpha.txt",
+      "right": "beta.txt"
+    }
+  },
+  {
+    "text": "сравни папку alpha с папкой beta",
+    "tool": "compare_folders",
+    "args": {
+      "left": "alpha",
+      "right": "beta",
+      "limit": 8
+    }
+  },
+  {
+    "text": "найди текст needle в файлах в загрузках",
+    "tool": "search_text_in_files",
+    "args": {
+      "query": "needle",
+      "folder": "загрузки",
+      "limit": 10
+    }
+  },
+  {
+    "text": "что занимает место на диске",
+    "tool": "find_large_files",
+    "args": {
+      "folder": "",
+      "limit": 10
+    }
+  },
+  {
+    "text": "почему заполнен диск",
+    "tool": "find_large_files",
+    "args": {
+      "folder": "",
+      "limit": 10
+    }
+  },
+  {
+    "text": "что занимает место в папке загрузки",
+    "tool": "find_large_files",
+    "args": {
+      "folder": "загрузки",
+      "limit": 10
+    }
+  },
+  {
+    "text": "найди папку проекты",
+    "tool": "search_folders",
+    "args": {
+      "query": "проекты",
+      "folder": ""
+    }
+  },
+  {
+    "text": "открой youtube.com",
+    "tool": "open_url",
+    "args": {
+      "url": "youtube.com"
+    }
+  },
+  {
+    "text": "открой загрузки",
+    "tool": "open_folder",
+    "args": {
+      "path": "загрузки"
+    }
+  },
+  {
+    "text": "покажи окна",
+    "tool": "list_windows",
+    "args": {}
+  },
+  {
+    "text": "покажи элементы окна Chrome",
+    "tool": "list_window_elements",
+    "args": {
+      "window_title": "Chrome",
+      "max_items": 60
+    }
+  },
+  {
+    "text": "какие кнопки есть в окне Документ",
+    "tool": "list_window_elements",
+    "args": {
+      "window_title": "Документ",
+      "max_items": 60
+    }
+  },
+  {
+    "text": "что можно нажать в окне Проводник",
+    "tool": "list_window_elements",
+    "args": {
+      "window_title": "Проводник",
+      "max_items": 60
+    }
+  },
+  {
+    "text": "переключись на окно браузер",
+    "tool": "focus_window",
+    "args": {
+      "title": "браузер"
+    }
+  },
+  {
+    "text": "закрой окно блокнот",
+    "tool": "close_window",
+    "args": {
+      "title": "блокнот"
+    }
+  },
+  {
+    "text": "закрой активное окно",
+    "tool": "close_window",
+    "args": {
+      "title": ""
+    }
+  },
+  {
+    "text": "закрой браузер",
+    "tool": "close_window",
+    "args": {
+      "title": "браузер"
+    }
+  },
+  {
+    "text": "закрой оконный менеджер",
+    "tool": "close_window",
+    "args": {
+      "title": "оконный менеджер"
+    }
+  },
+  {
+    "text": "распакуй архив backup.zip",
+    "tool": "extract_archive",
+    "args": {
+      "path": "backup.zip",
+      "destination": ""
+    }
+  },
+  {
+    "text": "архивируй папку документы",
+    "tool": "create_archive",
+    "args": {
+      "source": "документы",
+      "destination": ""
+    }
+  },
+  {
+    "text": "сожми папку документы в архив backup.zip",
+    "tool": "create_archive",
+    "args": {
+      "source": "документы",
+      "destination": "backup.zip"
+    }
+  },
+  {
+    "text": "создай архив backup.zip из папки документы",
+    "tool": "create_archive",
+    "args": {
+      "source": "документы",
+      "destination": "backup.zip"
+    }
+  },
+  {
+    "text": "извлеки архив backup.zip в папку restored",
+    "tool": "extract_archive",
+    "args": {
+      "path": "backup.zip",
+      "destination": "restored"
+    }
+  },
+  {
+    "text": "закрепи окно влево",
+    "tool": "snap_active_window",
+    "args": {
+      "side": "left"
+    }
+  },
+  {
+    "text": "сверни активное окно",
+    "tool": "minimize_active_window",
+    "args": {}
+  },
+  {
+    "text": "прочитай файл notes.txt",
+    "tool": "read_text_file",
+    "args": {
+      "path": "notes.txt",
+      "max_chars": 20000
+    }
+  },
+  {
+    "text": "покажи содержимое папки проекты",
+    "tool": "list_directory",
+    "args": {
+      "path": "проекты"
+    }
+  },
+  {
+    "text": "скопируй файл notes.txt в backup.txt",
+    "tool": "copy_path",
+    "args": {
+      "source": "notes.txt",
+      "destination": "backup.txt"
+    }
+  },
+  {
+    "text": "переименуй notes.txt в final.txt",
+    "tool": "move_path",
+    "args": {
+      "source": "notes.txt",
+      "destination": "final.txt"
+    }
+  },
+  {
+    "text": "напечатай привет в окне блокнот",
+    "tool": "type_text",
+    "args": {
+      "text": "привет",
+      "window_title": "блокнот"
+    }
+  },
+  {
+    "text": "нажми ctrl+s в окне документ",
+    "tool": "press_keys",
+    "args": {
+      "keys": "ctrl+s",
+      "window_title": "документ"
+    }
+  },
+  {
+    "text": "нажми кнопку сохранить в окне документ",
+    "tool": "click_element",
+    "args": {
+      "element_name": "сохранить",
+      "window_title": "документ",
+      "button": "left"
+    }
+  },
+  {
+    "text": "кликни правой кнопкой по кнопке открыть в окне папка",
+    "tool": "click_element",
+    "args": {
+      "element_name": "открыть",
+      "window_title": "папка",
+      "button": "right"
+    }
+  },
+  {
+    "text": "вставь из буфера обмена в окне блокнот",
+    "tool": "press_keys",
+    "args": {
+      "keys": "ctrl+v",
+      "window_title": "блокнот"
+    }
+  },
+  {
+    "text": "что в буфере обмена",
+    "tool": "get_clipboard",
+    "args": {}
+  },
+  {
+    "text": "что в буфере",
+    "tool": "get_clipboard",
+    "args": {}
+  },
+  {
+    "text": "скопируй hello в буфер обмена",
+    "tool": "set_clipboard",
+    "args": {
+      "text": "hello"
+    }
+  },
+  {
+    "text": "который час",
+    "tool": "get_datetime",
+    "args": {
+      "kind": "time"
+    }
+  },
+  {
+    "text": "какая сегодня дата",
+    "tool": "get_datetime",
+    "args": {
+      "kind": "date"
+    }
+  },
+  {
+    "text": "включи звук",
+    "tool": "unmute_volume",
+    "args": {}
+  },
+  {
+    "text": "поставь звук на 30",
+    "tool": "set_volume",
+    "args": {
+      "level": 30
+    }
+  },
+  {
+    "text": "покажи список окон",
+    "tool": "list_windows",
+    "args": {}
+  },
+  {
+    "text": "переключись на браузер",
+    "tool": "focus_window",
+    "args": {
+      "title": "браузер"
+    }
+  },
+  {
+    "text": "скопируй текст в буфер",
+    "tool": "set_clipboard",
+    "args": {
+      "text": "текст"
+    }
+  },
+  {
+    "text": "какая завтра дата",
+    "tool": "get_datetime",
+    "args": {
+      "kind": "tomorrow"
+    }
+  },
+  {
+    "text": "какая вчера была дата",
+    "tool": "get_datetime",
+    "args": {
+      "kind": "yesterday"
+    }
+  },
+  {
+    "text": "прочитай документ отчет.docx",
+    "tool": "read_text_file",
+    "args": {
+      "path": "отчет.docx",
+      "max_chars": 20000
+    }
+  },
+  {
+    "text": "допиши в документ отчет.docx новый абзац",
+    "tool": "append_file",
+    "args": {
+      "path": "отчет.docx",
+      "content": "новый абзац"
+    }
+  },
+  {
+    "text": "допиши в PDF report.pdf новая строка",
+    "tool": "append_file",
+    "args": {
+      "path": "report.pdf",
+      "content": "новая строка"
+    }
+  },
+  {
+    "text": "восстанови предыдущую версию документа report.docx",
+    "tool": "restore_document_backup",
+    "args": {
+      "path": "report.docx"
+    }
+  },
+  {
+    "text": "отмени редактирование файла report.docx",
+    "tool": "restore_document_backup",
+    "args": {
+      "path": "report.docx"
+    }
+  },
+  {
+    "text": "допиши в документ \"quarterly report.docx\" итоги",
+    "tool": "append_file",
+    "args": {
+      "path": "quarterly report.docx",
+      "content": "итоги"
+    }
+  },
+  {
+    "text": "собери материалы об искусственном интеллекте в документ ai.docx",
+    "tool": "compile_research_report",
+    "args": {
+      "topic": "искусственном интеллекте",
+      "path": "ai.docx"
+    }
+  },
+  {
+    "text": "собери материалы об искусственном интеллекте в презентацию ai-deck",
+    "tool": "compile_research_report",
+    "args": {
+      "topic": "искусственном интеллекте",
+      "path": "ai-deck.pptx"
+    }
+  },
+  {
+    "text": "подготовь аналитический отчет про рынок ИИ в документ report",
+    "tool": "compile_research_report",
+    "args": {
+      "topic": "рынок ИИ",
+      "path": "report.docx"
+    }
+  },
+  {
+    "text": "подготовь аналитический отчет про ИИ в медицине",
+    "tool": "compile_research_report",
+    "args": {
+      "topic": "ИИ в медицине",
+      "path": "аналитический отчет - ИИ в медицине.docx",
+      "auto_version": true
+    }
+  },
+  {
+    "text": "сделай аналитическую презентацию о климате",
+    "tool": "compile_research_report",
+    "args": {
+      "topic": "климате",
+      "path": "аналитическая презентация - климате.pptx",
+      "auto_version": true
+    }
+  },
+  {
+    "text": "проанализируй проект в папке demo",
+    "tool": "analyze_project",
+    "args": {
+      "folder": "demo",
+      "path": ""
+    }
+  },
+  {
+    "text": "подготовь анализ проекта demo в документ report",
+    "tool": "analyze_project",
+    "args": {
+      "folder": "demo",
+      "path": "report.docx"
+    }
+  },
+  {
+    "text": "проанализируй проект demo в документ analysis report",
+    "tool": "analyze_project",
+    "args": {
+      "folder": "demo",
+      "path": "analysis report.docx"
+    }
+  },
+  {
+    "text": "резюмируй документ report.docx",
+    "tool": "summarize_document",
+    "args": {
+      "source": "report.docx",
+      "path": ""
+    }
+  },
+  {
+    "text": "подготовь резюме по документу report.docx",
+    "tool": "summarize_document",
+    "args": {
+      "source": "report.docx",
+      "path": ""
+    }
+  },
+  {
+    "text": "подготовь выжимку из документа report.docx в документ short summary",
+    "tool": "summarize_document",
+    "args": {
+      "source": "report.docx",
+      "path": "short summary.docx"
+    }
+  },
+  {
+    "text": "создай документ отчет.docx с текстом привет",
+    "tool": "create_file",
+    "args": {
+      "path": "отчет.docx",
+      "content": "привет"
+    }
+  },
+  {
+    "text": "создай pdf документ отчет с текстом первая строка",
+    "tool": "create_file",
+    "args": {
+      "path": "отчет.pdf",
+      "content": "первая строка"
+    }
+  },
+  {
+    "text": "напиши в файл заметка.pdf итоговый текст",
+    "tool": "create_file",
+    "args": {
+      "path": "заметка.pdf",
+      "content": "итоговый текст"
+    }
+  },
+  {
+    "text": "создай презентацию исследование с текстом Тема",
+    "tool": "create_file",
+    "args": {
+      "path": "исследование.pptx",
+      "content": "Тема"
+    }
+  },
+  {
+    "text": "создай powerpoint презентацию результат.pptx с текстом Тема",
+    "tool": "create_file",
+    "args": {
+      "path": "результат.pptx",
+      "content": "Тема"
+    }
+  },
+  {
+    "text": "конвертируй документ отчет.txt в docx",
+    "tool": "convert_document",
+    "args": {
+      "source": "отчет.txt",
+      "target_format": "docx",
+      "destination": ""
+    }
+  },
+  {
+    "text": "перемести файл a.txt в папку b",
+    "tool": "move_path",
+    "args": {
+      "source": "a.txt",
+      "destination": "b/a.txt"
+    }
+  },
+  {
+    "text": "копируй файл a.txt в папку b",
+    "tool": "copy_path",
+    "args": {
+      "source": "a.txt",
+      "destination": "b/a.txt"
+    }
+  }
+]

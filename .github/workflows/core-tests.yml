@@ -1,0 +1,45 @@
+name: windows-core
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+  DOTNET_NOLOGO: "1"
+  PYTHONUTF8: "1"
+
+jobs:
+  windows-core:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          architecture: x64
+          cache: pip
+          cache-dependency-path: src/Artas.Desktop/requirements*.txt
+      - run: python -m pip install -r src/Artas.Desktop/requirements-build.txt
+      - run: dotnet build Artas.slnx --nologo
+      - run: dotnet test Artas.slnx --no-build -v:minimal --nologo
+      - run: python -m ruff check src/Artas.Desktop tests/desktop
+      - run: python -m ruff format --check --line-length 108 src/Artas.Desktop tests/desktop
+      - name: Qt unit and integration tests
+        shell: pwsh
+        run: |
+          $env:PYTHONPATH = (Resolve-Path src/Artas.Desktop).Path
+          python -m unittest discover -s tests/desktop -v
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          foreach ($name in 'smoke_engine', 'smoke_shell', 'smoke_workspace', 'smoke_portable') {
+            python "tests/desktop/$name.py"
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+          python src/Artas.Desktop/launcher.py --self-test

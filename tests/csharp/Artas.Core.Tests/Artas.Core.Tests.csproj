@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <NoWarn>$(NoWarn);CA1707</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit.v3.assert" />
+    <PackageReference Include="xunit.v3.core" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\src\Artas.Core\Artas.Core.csproj" />
+    <ProjectReference Include="..\..\..\src\Artas.AI\Artas.AI.csproj" />
+    <ProjectReference Include="..\..\..\src\Artas.Infrastructure\Artas.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\src\Artas.Execution\Artas.Execution.csproj" />
+    <ProjectReference Include="..\..\..\src\Artas.Integrations\Artas.Integrations.csproj" />
+    <ProjectReference Include="..\..\..\src\Artas.Perception\Artas.Perception.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Routing/router_parity_corpus.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

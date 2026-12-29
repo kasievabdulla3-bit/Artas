@@ -1,0 +1,65 @@
+# Secrets and local environment
+.env
+
+# Models and large binaries (downloaded at install time)
+assets/models/
+# Anchor the download folder so Git on Windows still sees src/**/Models/*.cs.
+/models/
+*.gguf
+*.onnx
+*.bin
+llama-bin/
+whisper/
+piper-voices/
+
+# Build artifacts
+artifacts/
+build/
+dist/
+*.spec
+!installer/windows/Artas.spec
+installer/Output/
+
+# Portable Artas profile and staging directories
+/.afk/
+/.artas-test-*/
+/.artas-import-*/
+/.publisher/
+*.key
+*.pem
+*.pfx
+*.p12
+*.secrets.json
+.env.*
+!.env.example
+.ruff_cache/
+.vs/
+
+# Generated runtime state / logs / config
+apps.json
+logs/
+*.log
+artas_config.json
+custom_commands.json
+tests/sandbox/
+data/
+.webview/
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# .NET
+**/bin/
+**/obj/
+TestResults/
+node_modules/
+
+# Native Qt desktop
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+profiler/traces/

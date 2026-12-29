@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>Artas.Engine</AssemblyName>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PublishSingleFile Condition="'$(RuntimeIdentifier)' != ''">true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+    <PackageReference Include="Microsoft.Extensions.Http" />
+    <PackageReference Include="Microsoft.Extensions.Logging" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+    <PackageReference Include="SharpHook" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Artas.UI.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Artas.Core\Artas.Core.csproj" />
+    <ProjectReference Include="..\Artas.Presentation\Artas.Presentation.csproj" />
+    <ProjectReference Include="..\Artas.Infrastructure\Artas.Infrastructure.csproj" />
+    <ProjectReference Include="..\Artas.Execution\Artas.Execution.csproj" />
+    <ProjectReference Include="..\Artas.Perception\Artas.Perception.csproj" />
+    <ProjectReference Include="..\Artas.Automation\Artas.Automation.csproj" />
+    <ProjectReference Include="..\Artas.AI\Artas.AI.csproj" />
+    <ProjectReference Include="..\Artas.Integrations\Artas.Integrations.csproj" />
+  </ItemGroup>
+
+  <Target Name="StripWindowsPublishArtifacts" AfterTargets="Publish" Condition="'$(RuntimeIdentifier)' == 'win-x64'">
+    <ItemGroup>
+      <_ArtasPublishSymbols Include="$(PublishDir)**/*.pdb" />
+      <_ArtasForeignKernelFiles Include="$(PublishDir)kernels/*;$(PublishDir)ggml-metal-impl.h;$(PublishDir)ggml-common.h" />
+      <_ArtasForeignRuntimeDirs Include="$(PublishDir)runtimes/linux-arm;$(PublishDir)runtimes/linux-arm64;$(PublishDir)runtimes/linux-x64;$(PublishDir)runtimes/macos-arm64;$(PublishDir)runtimes/macos-x64;$(PublishDir)runtimes/win-x86;$(PublishDir)runtimes/win-arm64;$(PublishDir)runtimes/noavx/linux-x64;$(PublishDir)runtimes/noavx/win-x86" />
+    </ItemGroup>
+    <Delete Files="@(_ArtasPublishSymbols);@(_ArtasForeignKernelFiles)" TreatErrorsAsWarnings="true" />
+    <RemoveDir Directories="$(PublishDir)kernels" />
+    <RemoveDir Directories="@(_ArtasForeignRuntimeDirs)" />
+    <RemoveDir Directories="$(PublishDir)arm64" />
+  </Target>
+
+</Project>

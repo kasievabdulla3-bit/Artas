@@ -1,0 +1,5 @@
+-r requirements.txt
+pyinstaller==6.19.0
+Pillow==13.0.0
+ruff==0.17.8
+pywin32==312; sys_platform == "win32"

@@ -1,0 +1,27 @@
+namespace Artas.Presentation.ViewModels;
+
+public sealed record OperatorPrivacyAuditEvent(
+    string EventId,
+    OperatorPrivacyEventKind Kind,
+    OperatorPrivacyEventSeverity Severity,
+    OperatorPrivacyEventDecision Decision,
+    DateTimeOffset Timestamp,
+    string? RunId,
+    string Provider,
+    string PrivacyMode,
+    OperatorPrivacyDestinationClass DestinationClass,
+    OperatorPrivacyDataClass DataClass,
+    OperatorPrivacyRedactionOutcome RedactionOutcome,
+    bool? ContainsFileContext,
+    bool? ContainsMemoryContext,
+    bool? WasMinimized,
+    int OriginalChars,
+    int TransmittedChars,
+    int RedactionCount,
+    int SecretFindingCount,
+    IReadOnlyList<string> FindingKinds,
+    string ReasonSummary,
+    string? RecoveryHint,
+    bool CorrelationUnavailable,
+    bool ContextMetadataUnavailable,
+    string TextFallback);

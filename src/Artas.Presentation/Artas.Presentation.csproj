@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Artas.Core\Artas.Core.csproj" />
+    <ProjectReference Include="..\Artas.Execution\Artas.Execution.csproj" />
+    <ProjectReference Include="..\Artas.Perception\Artas.Perception.csproj" />
+    <ProjectReference Include="..\Artas.Automation\Artas.Automation.csproj" />
+    <ProjectReference Include="..\Artas.AI\Artas.AI.csproj" />
+  </ItemGroup>
+
+</Project>

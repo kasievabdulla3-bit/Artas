@@ -1,0 +1,32 @@
+namespace Artas.Presentation.ViewModels;
+
+public enum OperatorConfirmationActionKind
+{
+    Unknown,
+    FileOpen,
+    FileCreate,
+    FileModify,
+    FileCopyMove,
+    FileDelete,
+    ArchiveCreate,
+    ArchiveExtract,
+    DocumentConversion,
+    FolderOrganization,
+    DuplicateQuarantine,
+    UndoOperation,
+    BackupRestore,
+    NetworkAccess,
+    InputInjection,
+    WindowControl,
+    ProcessControl,
+    ShellExecution,
+    ApplicationLaunch,
+    ClipboardReplace,
+    SystemSetting,
+    MemoryDelete,
+    MemoryClear,
+    AuditHistoryClear,
+    AutonomousPlanExecution,
+    RecoveryPlanExecution,
+    OtherToolAction,
+}

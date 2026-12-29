@@ -1,0 +1,28 @@
+namespace Artas.Presentation.ViewModels;
+
+public sealed record OperatorPlanSnapshot(
+    string? PlanId,
+    string? RunId,
+    string Objective,
+    OperatorPlanPurpose Purpose,
+    OperatorPlanStatus Status,
+    IReadOnlyList<OperatorPlanStepSnapshot> Steps,
+    int? CurrentStepIndex,
+    int CompletedStepCount,
+    int TotalStepCount,
+    string? TrustedRootPath,
+    string? VerificationSummary,
+    string? ErrorSummary,
+    string? RecoverySummary,
+    bool PartialMutationPossible,
+    bool IrreversibleActionsPossible,
+    bool RiskAssessmentUncertain,
+    bool IsRestored,
+    bool IsRedacted,
+    bool IsTruncated,
+    bool HasUnavailableFields,
+    DateTimeOffset? CreatedAtUtc,
+    DateTimeOffset? StartedAtUtc,
+    DateTimeOffset? PausedAtUtc,
+    DateTimeOffset? FinishedAtUtc,
+    string ExactTextFallback);

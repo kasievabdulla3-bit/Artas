@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Artas.AI/Artas.AI.csproj" />
+    <Project Path="src/Artas.Engine/Artas.Engine.csproj" />
+    <Project Path="src/Artas.Automation/Artas.Automation.csproj" />
+    <Project Path="src/Artas.Core/Artas.Core.csproj" />
+    <Project Path="src/Artas.Execution/Artas.Execution.csproj" />
+    <Project Path="src/Artas.Infrastructure/Artas.Infrastructure.csproj" />
+    <Project Path="src/Artas.Integrations/Artas.Integrations.csproj" />
+    <Project Path="src/Artas.Perception/Artas.Perception.csproj" />
+    <Project Path="src/Artas.Presentation/Artas.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/csharp/">
+    <Project Path="tests/csharp/Artas.Core.Tests/Artas.Core.Tests.csproj" />
+    <Project Path="tests/csharp/Artas.UI.Tests/Artas.UI.Tests.csproj" />
+  </Folder>
+</Solution>
